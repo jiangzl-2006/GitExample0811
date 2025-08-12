@@ -32,8 +32,15 @@ hello github
 ## h2 hello word
 ## h2 hello word
 ## h2 hello word
+<<<<<<< HEAD
 ## h2 hello word
 ### h3 add a paragraph worddddddddddddddddddd
+=======
+### h3 hello word
+### h3 hello GitHub
+### h3 hello GitHub
+
+>>>>>>> bug/#001
 =======
 >>>>>>> origin
 Alternatively, for H1 and H2, an underline-ish style:
